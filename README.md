@@ -1,2 +1,41 @@
-# Record
-A notebook for names of people, places, and things, and for the timeline of events — carrying many stories and memories. 一个用于记下人名、地名、物名、事件时间线的备忘录，也带着很多故事与回忆。
+# Record 记录
+
+A notebook for names of people, places, and things, and for the timeline of events — carrying many stories and memories. Open source under CC BY 4.0.<br>
+一个用于记下人名、地名、物名、事件时间线的备忘录，也带着很多故事与回忆。以 CC BY 4.0 开源。
+
+## 🌳 Directory Tree 目录树
+
+### 🚪 basho 场所
+**Places.** The shape of the world.<br>
+**地名。** 世界的模样。
+
+### 🕰️ chrono 年代记
+**Events.** The order in which places and things interweave.<br>
+**事件时间线。**场所和事物相互交织的顺序。
+
+### 🎭 face 人
+**People.** Faces, of every kind.<br>
+**人名。**形形色色的面孔。
+
+### ✨️ memories 回忆
+Fragmentary, uncertain, felt, small, first-hand.<br>
+碎片化的，不确定的，感受的，微小的，切身的。
+
+### 📖 story 故事
+Told and retold, certain, ceremonial, vast, distant.<br>
+被反复述说的，确定的，仪式感的，宏大的，遥远的。
+
+### 🎈 trace 物
+**Objects.** They were never owned by anyone.<br>
+**物名。** 它们从来不曾被谁所拥有。
+
+## 🌱 Open Source 开源共享
+© 2026 yoku7hana. Licensed under CC BY 4.0.<br>
+所有内容在 CC BY 4.0 下开源。
+
+Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
+自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
+
+**⚠️ Disclaimer 免责声明**
+The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
+作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
