@@ -1,0 +1,106 @@
+# 枚举列表
+
+## key token
+child
+sibling
+spouse
+friend
+lover
+
+## un
+grandchild
+cousin
+
+# 排列顺序规则
+A relation B
+A 是B的什么 B
+A 比 B 小
+A gender = female
+排序没有任何含义，但必须分先后。
+
+# 1
+child 儿女
+    if A gender = female : daughter 女儿
+    if A gender = male : son 儿子
+    不能确定写（child） 子代
+
+反向推导
+parent 父母
+    if B gender = female : mother 母亲
+    if B gender = male : father 父亲
+    不能确定写（parent） 亲代
+
+# 2 直接写 sibling
+younger sibling 年下兄弟姐妹
+    if A gender = female : younger sister 妹妹
+    if A gender = male : younger brother 弟弟
+    不能确定写（younger） 年下手足
+
+反向推导
+elder sibling 年上兄弟姐妹
+    if B gender = female : elder sister 姐姐
+    if B gender = male : elder brother 哥哥
+    不能确定写（elder sibling） 年下手足
+
+# 3
+spouse 夫妻
+    A gender = female : wife 妻子
+    不能确定写（spouse） 配偶
+
+反向推导
+    B gender = male : husband 丈夫
+    不能确定写（spouse） 配偶
+
+# 4
+friend 朋友
+
+# 5
+lover 恋人
+    if gender = female : girlfriend 女朋友
+    if gender = male : boyfriend 男朋友
+    不能确定写（lover） 恋人
+
+# 6
+孙子女
+grandchild
+    if A gender = female, A's mother is B's daughter : grandaughter 外孙女
+    if A gender = female, A's mother is not B's daughter : 孙女
+    if A gender = male, A's mother is B's daughter : grandson 外孙
+    if A gender = male, A's mother is not B's daughter : daughter 孙子
+    不能确定写（grandchild） 孙代
+
+反向推导
+grandparent 祖父母
+    if B gender = female, A's mother is B's daughter : maternal grandma 外婆
+    if B gender = female, A's mother is not B's daughter : paternal grandma 奶奶
+    if B gender = male, A's mother is B's daughter : maternal grandpa 外公
+    if B gender = male, A's mother is not B's daughter : maternal grandma 爷爷
+    不能确定写（grandparent） 祖代
+
+# 7 直接写 cousin
+younger cousin 年下表亲
+    if A gender = female : XX 表妹
+    if A gender = male : XX 表弟
+    不能确定写（elder cousin） 年下表亲
+
+反向推导
+elder sibling 年上兄弟姐妹
+    if B gender = female : XX 表姐
+    if B gender = male : XX 表兄
+    不能确定写（elder cousin） 年上表亲
+
+# 8
+侄女/外甥女/侄子/外甥
+    if A gender = female, B is not sibling of A's mother : 侄女
+    if A gender = female, B is sibling of A's mother : 外甥女
+    if A gender = male, B is not sibling of A's mother : 侄子
+    if A gender = male, B is sibling of A's mother : 外甥
+    不能确定写（）手足子代
+
+反向推导
+姑/姨/叔/舅
+    if B gender = female, B is not sibling of A's mother : 姑
+    if B gender = female, B is sibling of A's mother : 姨
+    if B gender = male, B is not sibling of A's mother : 叔
+    if B gender = male, B is sibling of A's mother : 舅
+    不能确定写（）亲代手足
