@@ -1,0 +1,10 @@
+f_id_a,ship,f_id_b
+F_00001,child,F_00002
+F_00004,child,F_00003
+F_00005,child,F_00003
+F_00005,younger,F_00004
+F_00007,friend,F_00006
+F_00004,child,F_00008
+F_00005,child,F_00009
+F_00003,child,F_00011
+F_00003,child,F_00010
