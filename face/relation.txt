@@ -84,7 +84,7 @@ younger cousin 年下表亲
     不能确定写（elder cousin） 年下表亲
 
 反向推导
-elder sibling 年上兄弟姐妹
+elder cousin 年上兄弟姐妹
     if B gender = female : XX 表姐
     if B gender = male : XX 表兄
     不能确定写（elder cousin） 年上表亲
