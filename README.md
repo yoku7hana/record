@@ -30,12 +30,12 @@ Told and retold, certain, ceremonial, vast, distant.<br>
 **物名。** 它们从来不曾被谁所拥有。
 
 ## 🌱 Open Source 开源共享
-© 2026 yoku7hana. Licensed under CC BY 4.0.<br>
-所有内容在 CC BY 4.0 下开源。
+Public domain work. 2026 yoku7hana waived all rights to the works under CC0 1.0.<br>
+公有领域作品。2026 yoku7hana 以 CC0 1.0 放弃了所有作品权利。
 
-Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
-自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
+Free to use, share, adapt, and use commercially.<br>
+自由使用、传播、修改，以及商业使用。
 
 **⚠️ Disclaimer 免责声明**
-The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
+The creator (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。

@@ -9,51 +9,140 @@ SI_006,in,b,b
 
 ship_output
 so_id,en_name,zh_name,si_id,a_condition,b_condition,a_is_bs
-SO_001,daughter,女儿,SI_01,info:gender:female,useless,true
-SO_002,son,儿子,SI_01,info:gender:male,useless,true
-SO_003,child,子代,SI_01,info:gender:nonbinary,useless,true
-SO_004,mother,母亲,SI_01,useless,info:gender:female,false
-SO_005,father,父亲,SI_01,useless,info:gender:male,false
-SO_006,parent,亲代,SI_01,info:gender:nonbinary,useless,true
-SO_007,younger_sister,妹妹,SI_02,info:gender:female,useless,true
-SO_008,younger_brother,弟弟,SI_02,info:gender:male,useless,true
-SO_009,younger_sibling,年下手足,SI_02,info:gender:nonbinary,useless,true
-SO_010,elder_sister,姐姐,SI_02,useless,info:gender:female,false
-So_011,elder_brother,哥哥,SI_02,useless,info:gender:male,false
-So_012,elder_sibling,年上手足,SI_02,useless,info:gender:nonbinary,false
-So_013,wife,妻子,SI_03,info:gender:female,useless,true
-So_014,husband,丈夫,SI_03,info:gender:male,useless,true
-So_015,spouse,配偶,SI_03
-So_016,
-So_017,
-So_018,
-So_019,
-So_020,
-So_021,
-So_022,
-So_023,
-So_024,
-So_025,
-So_026,
-So_027,
-So_,
-So_,
-So_,
-So_,
+SO_001,daughter,女儿,SI_001,info:gender:female,useless,direct
+SO_002,son,儿子,SI_001,info:gender:male,useless,direct
+SO_003,child,子代,SI_001,info:gender:nonbinary,useless,direct
+SO_004,mother,母亲,SI_001,useless,info:gender:female,inverse
+SO_005,father,父亲,SI_001,useless,info:gender:male,inverse
+SO_006,parent,亲代,SI_001,info:gender:nonbinary,useless,direct
+SO_007,younger_sister,妹妹,SI_002,info:gender:female,useless,direct
+SO_008,younger_brother,弟弟,SI_002,info:gender:male,useless,direct
+SO_009,younger_sibling,年下手足,SI_002,info:gender:nonbinary,useless,direct
+SO_010,elder_sister,姐姐,SI_002,useless,info:gender:female,inverse
+SO_011,elder_brother,哥哥,SI_002,useless,info:gender:male,inverse
+SO_012,elder_sibling,年上手足,SI_002,useless,info:gender:nonbinary,inverse
+SO_013,wife,妻子,SI_003,info:gender:female,useless,direct
+SO_014,husband,丈夫,SI_003,info:gender:male,useless,inverse
+SO_015,spouse,配偶,SI_003,info:gender:nonbinary,useless,direct
+SO_019,friend,朋友,SI_004,useless,useless,direct
+SO_021,girlfriend,女友,SI_005,info:gender:female,useless,direct
+SO_022,boyfriend,男友,SI_005,info:gender:male,useless,inverse
+SO_023,lover,恋人,SI_005,info:gender:nonbinary,useless,direct
+SO_027,granddaughter,外孙女,SI_001,SO_004_is_SO_001_H_info:gender:female,useless,direct
+SO_028,grandson,外孙,SI_001,SO_004_is_SO_001_H_info:gender:male,useless,direct
+SO_029,granddaughter,孙女,SI_001,SO_005_is_SO_002_H_info:gender:female,useless,direct
+SO_030,grandson,孙子,SI_001,SO_005_is_SO_002_H_info:gender:male,useless,direct
+SO_031,grandchild,孙代,SI_001,C_SO_004_is_SO_001_Z_SO_005_is_SO_002_C_H_info:gender:nonbinary,useless,direct
+SO_032,maternal_grandma,外祖母,SI_001,info:gender:female,SO_004_is_SO_001,direct
+SO_033,maternal_grandpa,外祖父,SI_001,info:gender:male,SO_004_is_SO_001,direct
+SO_034,paternal_grandma,祖母,SI_001,info:gender:female,SO_005_is_SO_002,direct
+SO_035,paternal_grandpa,祖父,SI_001,info:gender:male,SO_005_is_SO_002,direct
+SO_036,grandparent,祖代,SI_001,info:gender:nonbinary,SO_004_is_SO_001_Z_SO_005_is_SO_002,direct
+SO_042,niece,外甥女,SI_001,C_SO_010_is_SO_004_C_Z_C_SO_007_is_SO_004_C,info:gender:female,inverse
+SO_043,nephew,外甥,SI_001,C_SO_010_is_SO_004_C_Z_C_SO_007_is_SO_004_C,info:gender:male,inverse
+SO_044,niece,侄女,SI_001,C_SO_011_is_SO_005_C_Z_C_SO_008_is_SO_005_C,info:gender:female,inverse
+SO_045,nephew,侄子,SI_001,C_SO_011_is_SO_005_C_Z_C_SO_008_is_SO_005_C,info:gender:male,inverse
+SO_046,nibling,手足子代,SI_001,C_SO_010_is_SO_004_C_Z_C_SO_007_is_SO_004_C_Z_C_SO_011_is_SO_005_C_Z_C_SO_008_is_SO_005_C,info:gender:nonbinary,inverse
+SO_037,maternal_aunt,姨,SI_001,info:gender:female,C_SO_004_is_SO_010_C_Z_C_SO_004_is_SO_007_C,direct
+SO_038,maternal_uncle,舅,SI_001,info:gender:male,C_SO_004_is_SO_010_C_Z_C_SO_004_is_SO_007_C,direct
+SO_039,paternal_aunt,姑,SI_001,info:gender:female,C_SO_005_is_SO_011_C_Z_C_SO_005_is_SO_008_C,direct
+SO_040,paternal_uncle,叔,SI_001,info:gender:male,C_SO_005_is_SO_011_C_Z_C_SO_005_is_SO_008_C,direct
+SO_041,parent_sibling,亲代手足,SI_001,info:gender:nonbinary,SO_004_is_SO_010_Z_SO_004_is_SO_007_Z_SO_005_is_SO_011_Z_SO_005_is_SO_008,direct
+SO_047,cousin,表妹,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,info:gender:female,direct
+SO_048,cousin,表弟,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,info:gender:male,direct
+SO_049,cousin,年下表亲,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,useless,direct
+SO_050,cousin,表姐,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,info:gender:female,direct
+SO_051,cousin,表哥,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,info:gender:male,direct
+SO_052,cousin,年上表亲,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,useless,direct
+SO_053,cousin,表妹,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,info:gender:female,inverse
+SO_054,cousin,表弟,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,info:gender:male,inverse
+SO_055,cousin,年下表亲,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_008,useless,inverse
+SO_056,cousin,表姐,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,info:gender:female,inverse
+SO_057,cousin,表哥,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,info:gender:male,inverse
+SO_058,cousin,年上表亲,SI_001,C_SO_005_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_005_is_SO_003_is_SO_002_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_001_is_SO_002_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_001_C
+    _Z_C_SO_004_is_SO_003_is_SO_002_is_SO_002_C_H_SI_002,useless,inverse
 
 
-
-
-
-SO_n,ma-granma,外祖母,SI_01,SO_003_is_SO_001,info:gender:female,false
-SO_n,ma-granpa,外祖母,SI_01,SO_003_is_SO_001,info:gender:male,false
-
-
-
-true
-A是B的
-false
-B是A的
-
-,儿子,
-,儿子,
