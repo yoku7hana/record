@@ -1,7 +1,7 @@
 # Record 记录
 
-A notebook for names of people, places, and things, and for the timeline of events — carrying many stories and memories. Open source under CC BY 4.0.<br>
-一个用于记下人名、地名、物名、事件时间线的备忘录，也带着很多故事与回忆。以 CC BY 4.0 开源。
+A notebook for names of people, places, and things, and for the timeline of events — carrying many stories and memories. Released into the public domain under CC0 1.0.<br>
+一个用于记下人名、地名、物名、事件时间线的备忘录，也带着很多故事与回忆。根据 CC0 1.0 进入公有领域。
 
 ## 🌳 Directory Tree 目录树
 
