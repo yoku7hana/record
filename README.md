@@ -38,4 +38,4 @@ Free to use, share, adapt, and use commercially.<br>
 
 **⚠️ Disclaimer 免责声明**
 The creator (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
-作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
+创作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
