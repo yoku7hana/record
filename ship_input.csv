@@ -1,5 +1,5 @@
-si_id,name,a,b
-SI_001,child,f,f
+name,
+child,f,f
 SI_002,younger,f,f
 SI_003,spouse,f,f
 SI_004,friend,f,f
